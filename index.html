@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+</head>
+<style>
+    body
+    {
+     margin: 0;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items:center;
+     background: #f2f2f2;
+     font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .login-box
+    {
+        background: white;
+        padding:40px;
+        width:350px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: aliceblue;
+    }
+
+    h1
+    {
+        text-align: center;
+        margin-bottom: 25px;
+        color:#333;
+    }
+
+    .input
+    {
+        margin:10px;
+        padding:12px ;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        width:80%;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    .input:focus
+    {
+        border-color: rgb(26, 131, 218);
+        box-shadow: rgb(113, 166, 247);
+        outline: none;
+    }
+
+    button
+    {
+        width:100%;
+        border: none;
+        border-radius: 8px;
+        margin-top: 15px;
+        transition: 0.3s;
+        cursor: pointer;
+        font-size: 16px;
+        color:white ;
+        background: #4A90E2;
+        padding: 12px;
+        
+    }
+
+    button:hover
+    {
+       background:#05438a;
+    }
+</style>
+<body>
+    <div class="login-box">
+    <form>
+    <h1>Login</h1>
+    <lable>User Name</lable>
+    <input type="text" class="input" placeholder="Enter your User Name"><br><br>
+    <lable>Email-Id</lable>
+    <input type="email" class="input" placeholder="Enter Email-Id"><br><br>
+    <lable>Password</lable>
+    <input type="password" class="input" placeholder="Enter Password"><br><br>
+    <button>LOGIN</button>
+    </form>
+    </div>
+</body> 
+</html>
